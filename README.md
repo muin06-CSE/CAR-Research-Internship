@@ -31,6 +31,21 @@ This repository documents my research activities, paper reviews, summaries, and 
 - Improve technical reading and scientific writing.
 - Build a strong foundation in intelligent systems.
 
----
+### Task 02: Research Gap Identification
 
-*Learning, researching, and exploring intelligent systems.*
+**Paper Title:** Vision-Language-Action (VLA) Models: Concepts, Progress, Applications and Challenges
+
+**Focus Areas:**
+
+- Identifying the main research problems in existing VLA models.
+- Analyzing limitations related to speed, accuracy, safety, and computational requirements.
+- Identifying research gaps in balancing speed, accuracy, and safety together.
+- Proposing an adaptive approach using smaller models for easy tasks and larger models for difficult or risky tasks.
+- Exploring potential benefits in computational efficiency, energy consumption, and robot safety.
+
+## Objectives
+
+- Develop research gap identification and analytical skills.
+- Understand the limitations of existing VLA models.
+- Explore potential solutions to real-world robotics challenges.
+- Improve critical thinking and scientific research skills.
